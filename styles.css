@@ -1,21 +1,22 @@
 /* ================================================================
-   Solutec — Soluciones que conectan
-   Símbolo: Opción 3 "Encaje" (Logo Solutec (1).pdf) · Lema comercial: "Soluciones que conectan"
-   Dirección: editorial clara, tipografía grande, reglas finas, sin glows
-   Paleta: #102744 · #1769AA · #F4F7FA · #A9B8C8
-   Tipografías: Manrope (títulos) · Inter (textos)
+   Solutec — Piezas que encajan
+   Símbolo: Opción 3 "Encaje" (Logo Solutec (1).pdf)
+   Dirección: limpia pero no vacía, editorial, tipografía protagonista,
+              transiciones suaves, animaciones discretas
+   Paleta: #14243A · #315B82 · #F5F6F8 · #FFFFFF
+   Tipografías: Manrope (títulos y encabezados) · Inter (textos y navegación)
    ================================================================ */
 
 :root {
-  --navy: #102744;
-  --navy-soft: #1b395e;
-  --blue: #1769aa;
-  --blue-light: #4aa8e8;
-  --white: #f4f7fa;
+  --navy: #14243a;
+  --navy-soft: #315b82;
+  --blue: #315b82;
+  --blue-light: #6f96b8;
+  --white: #f5f6f8;
   --grey: #a9b8c8;
-  --line: #dce4ec;
-  --ink: #102744;
-  --muted: #617287;
+  --line: #e1e6ec;
+  --ink: #14243a;
+  --muted: #5d6b7b;
   --paper: #ffffff;
   --container: 1180px;
 }
@@ -169,10 +170,12 @@ body.app-mode .site-footer { display: none; }
 }
 .presentacion__inner { position: relative; text-align: center; }
 .presentacion__title {
-  font-size: clamp(4rem, 12vw, 9rem);
-  font-weight: 700; letter-spacing: -.075em; line-height: .95;
+  font-size: clamp(2.6rem, 5.6vw, 4.8rem);
+  font-weight: 700; letter-spacing: -.045em; line-height: 1.06;
+  max-width: 900px; margin-inline: auto;
 }
 .presentacion__dot { color: var(--blue); }
+.presentacion__title em { font-style: normal; color: var(--blue); }
 .presentacion__lead {
   margin: 26px auto 0; max-width: 570px;
   color: var(--muted); font-size: 1.05rem;
@@ -180,18 +183,18 @@ body.app-mode .site-footer { display: none; }
 .presentacion .btn { margin-top: 36px; }
 
 /* ---------------- Solutions ---------------- */
-.solutions-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0 56px; }
+.solutions-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0 32px; }
 .solution-card {
   position: relative; border-top: 2px solid var(--navy);
   padding: 30px 0 36px;
 }
 .solution-card__num {
   position: absolute; top: 26px; right: 0;
-  font-family: 'Manrope', sans-serif; font-size: 1.1rem; font-weight: 700; color: #cfd9e3;
+  font-family: 'Manrope', sans-serif; font-size: 1.1rem; font-weight: 700; color: var(--line);
 }
 .solution-card h3 { font-size: 1.4rem; font-weight: 700; }
 .solution-card > p { margin-top: 12px; color: var(--muted); font-size: .92rem; max-width: 460px; }
-.solution-card ul { margin-top: 18px; display: grid; grid-template-columns: 1fr 1fr; gap: 8px 18px; }
+.solution-card ul { margin-top: 18px; display: grid; gap: 8px; }
 .solution-card li { position: relative; padding-left: 15px; font-size: .82rem; }
 .solution-card li::before { content: ''; position: absolute; left: 0; top: .62em; width: 5px; height: 5px; background: var(--blue); }
 
@@ -405,7 +408,7 @@ body.intro-active .site-footer { opacity: 0; }
 
 /* ---------------- Responsive ---------------- */
 @media (max-width: 1080px) {
-  .presentacion__title { font-size: clamp(4rem, 11vw, 8rem); }
+  .presentacion__title { font-size: clamp(2.4rem, 6vw, 4.2rem); }
   .nosotros, .contact__inner { gap: 50px; }
   .nav { gap: 20px; }
 }
@@ -431,7 +434,7 @@ body.intro-active .site-footer { opacity: 0; }
 @media (max-width: 680px) {
   .container { width: min(100% - 36px, var(--container)); }
   .section { padding: 76px 0; }
-  .presentacion__title { font-size: clamp(3.4rem, 14vw, 5rem); }
+  .presentacion__title { font-size: clamp(2.1rem, 8vw, 3.2rem); }
   .presentacion__lead { font-size: .96rem; margin-top: 20px; }
   .presentacion .btn { margin-top: 28px; }
   .project-card { grid-template-columns: 1fr; gap: 14px; }
@@ -447,7 +450,7 @@ body.intro-active .site-footer { opacity: 0; }
 }
 
 @media (max-width: 420px) {
-  .presentacion__title { font-size: 3.1rem; }
+  .presentacion__title { font-size: 2.3rem; }
   .footer-nav { grid-template-columns: 1fr; }
 }
 

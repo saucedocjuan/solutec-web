@@ -133,7 +133,7 @@
       `).join('');
     };
 
-    const categories = ['Todos', ...new Set(window.SOLUTEC_PROJECTS.map(p => p.category))];
+    const categories = ['Todos', 'Sistemas de gestión', 'Software a medida', 'Desarrollo web'];
     if (filters) {
       filters.innerHTML = categories.map((cat, i) => `
         <button class="filter-btn${i === 0 ? ' is-active' : ''}" type="button" data-filter="${esc(cat)}">${esc(cat)}</button>

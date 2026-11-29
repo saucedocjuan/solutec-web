@@ -28,7 +28,7 @@ window.SOLUTEC_PROJECTS = [
   },
   {
     title: "FEROZ GYM",
-    category: "Presencia digital",
+    category: "Desarrollo web",
     description: "Landing y plataforma de gimnasio con planes, reserva de clases, registro de socios, pagos simulados y dashboard privado. Diseño oscuro, responsive y orientado a conversión.",
     tags: ["Next.js", "React", "Dashboard"],
     year: "2024",
@@ -50,7 +50,7 @@ window.SOLUTEC_PROJECTS = [
   },
   {
     title: "Business Intelligence",
-    category: "Integraciones",
+    category: "Software a medida",
     description: "Dashboards analíticos que consolidan datos de distintas fuentes en indicadores claros para la toma de decisiones. Modelado, DAX y visualizaciones accionables.",
     tags: ["Power BI", "DAX", "SQL"],
     year: "2023",
@@ -61,7 +61,7 @@ window.SOLUTEC_PROJECTS = [
   },
   {
     title: "Retail Intelligence",
-    category: "Presencia digital",
+    category: "Desarrollo web",
     description: "Herramienta web para operación retail que cruza información de ventas y stock con una experiencia simple, rápida y sin servidor, pensada para el día a día de las tiendas.",
     tags: ["JavaScript", "Retail Ops", "UX"],
     year: "2023",

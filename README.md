@@ -1,6 +1,6 @@
-# Solutec — Soluciones que conectan
+# Solutec — Piezas que encajan
 
-Sitio web corporativo de **Solutec** — empresa de tecnología integral para PYMEs, comercios y emprendimientos. Usa el símbolo *Encaje* del branding original y el lema **Soluciones que conectan**.
+Sitio web corporativo de **Solutec**, empresa de tecnología orientada al desarrollo de soluciones digitales para pequeñas y medianas empresas. Usa el símbolo *Encaje* del branding original, el lema **Piezas que encajan** y el mensaje **Tecnología para empresas que buscan avanzar**.
 
 ## Ver el sitio
 
@@ -12,6 +12,8 @@ python -m http.server 8080
 
 Luego entrá a `http://localhost:8080`.
 
+Público: `https://saucedocjuan.github.io/solutec-web/`
+
 ## Estructura
 
 | Archivo | Contenido |
@@ -20,8 +22,16 @@ Luego entrá a `http://localhost:8080`.
 | `styles.css` | Diseño responsive, paleta y tipografías |
 | `script.js` | Menú móvil, filtros, animaciones y formulario |
 | `data.js` | Proyectos del portafolio (editar aquí) |
-| `assets/logo-encaje.svg` | Símbolo Encaje recreado en SVG |
-| `BRAND.md` | Tokens de marca y decisión de identidad |
+| `assets/logo-encaje.svg` | Símbolo Encaje recreado en SVG con la paleta vigente |
+| `BRAND.md` | Marca, posicionamiento y tokens de identidad |
+
+## Propuesta y servicios
+
+- **Portada:** Piezas que encajan · Tecnología para empresas que buscan avanzar.
+- **Especialización:** Sistemas de gestión · Software a medida · Desarrollo web.
+- **Quiénes somos:** presentación institucional, sin afirmaciones de estructura de equipo que no existe.
+- **Portafolio:** desarrollos reales relevados en `data.js`; no se afirma que estén en operación.
+- **Metodología:** cuatro etapas concretas, sin promesas de acompañamiento continuo ni resultados desde la primera entrega.
 
 ## Cambiar los datos de contacto
 
@@ -41,8 +51,9 @@ Después de la intro queda visible una sola sección: **Soluciones**. No hay scr
 
 ## Identidad
 
-- Lema: *Soluciones que conectan*
+- Lema: *Piezas que encajan*
 - Símbolo: cuadrado + círculo (Opción 3 — *Encaje*)
-- Paleta: `#102744` · `#1769AA` · `#F4F7FA` · `#A9B8C8`
-- Tipografías: **Manrope** (títulos) e **Inter** (textos), vía Google Fonts
-- Línea corporativa: marino `#102744` como color principal, azul `#1769AA` como acento, blanco y gris para equilibrar; tipografía limpia y geométrica, diseño minimalista con espacios amplios.
+- Paleta: `#14243A` (azul institucional) · `#315B82` (azul secundario) · `#F5F6F8` (gris institucional) · `#FFFFFF` (blanco)
+- Tipografías: **Manrope** (títulos y encabezados) e **Inter** (textos, descripciones y navegación), vía Google Fonts
+- Estilo: limpio pero no vacío, composiciones editoriales, tipografía protagonista, reglas finas, espacios amplios, animaciones discretas y transiciones suaves
+- Fotografía: pendiente de seleccionar un set acorde con esta línea
