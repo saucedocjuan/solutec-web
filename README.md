@@ -27,6 +27,10 @@ Luego entrá a `http://localhost:8080`.
 
 Los datos actuales son **de ejemplo** (`hola@solutec.com.ar`, `+54 11 5555-0142`, etc.). Reemplazarlos en `index.html` dentro de la sección `#contacto` y el footer.
 
+## Intro de entrada
+
+Al primer ingreso se muestra una animación única del símbolo Encaje (el cuadrado y el círculo se juntan) y luego se revela la página. Se guarda en `localStorage` para no repetirse. Para volver a verla: `?intro=1` al final de la URL.
+
 ## Identidad
 
 - Paleta: `#102744` · `#1769AA` · `#F4F7FA` · `#A9B8C8`

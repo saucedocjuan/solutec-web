@@ -4,6 +4,30 @@
 (function () {
   'use strict';
 
+  /* ---------- Intro (una sola vez) ---------- */
+  const intro = document.getElementById('intro');
+  if (intro) {
+    let seen = false;
+    try { seen = localStorage.getItem('solutec-intro-seen') === '1'; } catch (_) { /* sin storage */ }
+    const force = new URLSearchParams(window.location.search).has('intro');
+    const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    if ((seen && !force) || reduce) {
+      intro.remove();
+    } else {
+      document.body.classList.add('intro-active');
+      window.requestAnimationFrame(() => intro.classList.add('is-playing'));
+
+      const finish = () => {
+        intro.classList.add('is-done');
+        document.body.classList.remove('intro-active');
+        try { localStorage.setItem('solutec-intro-seen', '1'); } catch (_) { /* sin storage */ }
+        window.setTimeout(() => intro.remove(), 800);
+      };
+      window.setTimeout(finish, 2200);
+    }
+  }
+
   /* ---------- Header ---------- */
   const header = document.getElementById('siteHeader');
   const onScroll = () => header?.classList.toggle('is-scrolled', window.scrollY > 20);

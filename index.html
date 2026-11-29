@@ -16,6 +16,26 @@
 <body>
   <a class="skip-link" href="#main">Saltar al contenido</a>
 
+  <!-- ================= INTRO (una sola vez) ================= -->
+  <div class="intro" id="intro" aria-hidden="true">
+    <div class="intro__inner">
+      <svg class="intro__svg" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <mask id="introNotch">
+            <rect x="6" y="6" width="38" height="38" rx="9" fill="#ffffff"/>
+            <circle cx="48" cy="48" r="17" fill="#000000"/>
+          </mask>
+        </defs>
+        <rect class="intro__square" x="6" y="6" width="38" height="38" rx="9" fill="#F4F7FA" mask="url(#introNotch)"/>
+        <circle class="intro__circle" cx="48" cy="48" r="17" fill="#1769AA" stroke="#F4F7FA" stroke-width="3"/>
+        <circle class="intro__core" cx="48" cy="48" r="6" fill="#F4F7FA"/>
+      </svg>
+      <span class="intro__name">SOLUTEC<span>.</span></span>
+      <span class="intro__tagline">Piezas que encajan</span>
+    </div>
+    <span class="intro__progress"></span>
+  </div>
+
   <!-- ================= HEADER ================= -->
   <header class="site-header" id="siteHeader">
     <div class="container header-inner">
