@@ -180,9 +180,8 @@
       return;
     }
     const valor = campo => form.elements[campo]?.value.trim() || '';
+    const asunto = `Consulta Solutec — ${valor('nombre')}`;
     const cuerpo = [
-      'Hola Juan, tengo una consulta para SOLUTEC:',
-      '',
       `Nombre: ${valor('nombre')}`,
       `Empresa: ${valor('empresa') || '-'}`,
       `Email: ${valor('email')}`,
@@ -191,8 +190,8 @@
       'Consulta:',
       valor('mensaje')
     ].join('\n');
-    window.location.href = `https://wa.me/5493413361923?text=${encodeURIComponent(cuerpo)}`;
-    showToast('Se abrió WhatsApp con la consulta lista. Confirmá el envío desde ahí.');
+    window.location.href = `mailto:solutec.consultas@gmail.com?subject=${encodeURIComponent(asunto)}&body=${encodeURIComponent(cuerpo)}`;
+    showToast('Se abrió tu correo con la consulta lista. Revisalo y enviá el mail.');
   });
 
   form?.querySelectorAll('input, textarea').forEach(field => {
