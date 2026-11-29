@@ -25,7 +25,7 @@ Luego entrá a `http://localhost:8080`.
 
 ## Cambiar los datos de contacto
 
-Los datos actuales son **de ejemplo** (`hola@solutec.com.ar`, `+54 11 5555-0142`, etc.). Reemplazarlos en `index.html` dentro de la sección `#contacto` y el footer.
+El email ya es real: `solutec.consultas@gmail.com`. El teléfono (`+54 11 5555-0142`), la ubicación y el nombre de contacto siguen siendo **de ejemplo**; reemplazarlos en `index.html` dentro de `#contacto` y el footer.
 
 ## Intro de entrada
 

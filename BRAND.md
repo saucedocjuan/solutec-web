@@ -20,7 +20,7 @@ Fuente: `E:\Escritorio\Logo Solutec (1).pdf`, página 4.
 
 ## Contacto (placeholders a completar)
 - Nombre: `[Nombre Apellido]` · Cargo: `[Cargo]`
-- Email: `hola@solutec.com.ar`
+- Email: `solutec.consultas@gmail.com`
 - Teléfono: `[teléfono]`
 - Ubicación: `[ciudad, país]`
 
