@@ -1,6 +1,6 @@
-# Solutec — Piezas que encajan
+# Solutec — Soluciones que conectan
 
-Sitio web corporativo de **Solutec**, con identidad visual Opción 3 (*Encaje*) del branding original y portafolio de los sistemas desarrollados.
+Sitio web corporativo de **Solutec** — empresa de tecnología integral para PYMEs, comercios y emprendimientos. Usa el símbolo *Encaje* del branding original y el lema **Soluciones que conectan**.
 
 ## Ver el sitio
 
@@ -29,7 +29,7 @@ Los datos de contacto ya son reales: email `solutec.consultas@gmail.com`, WhatsA
 
 ## Intro de entrada
 
-En **cada carga** se muestra la animación del símbolo Encaje: las piezas giran y encajan con una onda de choque, aparece el wordmark letra por letra y el overlay se cierra como un iris. Para saltarla: `?nointro=1` al final de la URL (también se omite si el sistema tiene activado “reducir movimiento”).
+En **cada carga** se muestra la animación del símbolo Encaje: el cuadrado y el círculo giran y se conectan con una onda de choque, aparece el wordmark letra por letra y el overlay se cierra como un iris. Para saltarla: `?nointro=1` al final de la URL (también se omite si el sistema tiene activado “reducir movimiento”).
 
 ## Navegación
 
@@ -37,6 +37,8 @@ Después de la intro queda visible una sola sección: **Soluciones**. No hay scr
 
 ## Identidad
 
+- Lema: *Soluciones que conectan*
+- Símbolo: cuadrado + círculo (Opción 3 — *Encaje*)
 - Paleta: `#102744` · `#1769AA` · `#F4F7FA` · `#A9B8C8`
 - Tipografías: **Manrope** (títulos) e **Inter** (textos), vía Google Fonts
-- Eslogan: *Piezas que encajan*
+- Línea corporativa: marino `#102744` como color principal, azul `#1769AA` como acento, blanco y gris para equilibrar; tipografía limpia y geométrica, diseño minimalista con espacios amplios.

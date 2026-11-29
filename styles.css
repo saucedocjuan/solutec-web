@@ -1,6 +1,6 @@
 /* ================================================================
-   Solutec — Piezas que encajan
-   Identidad: Opción 3 "Encaje" (Logo Solutec (1).pdf)
+   Solutec — Soluciones que conectan
+   Símbolo: Opción 3 "Encaje" (Logo Solutec (1).pdf) · Lema comercial: "Soluciones que conectan"
    Dirección: editorial clara, tipografía grande, reglas finas, sin glows
    Paleta: #102744 · #1769AA · #F4F7FA · #A9B8C8
    Tipografías: Manrope (títulos) · Inter (textos)
@@ -84,8 +84,8 @@ body.app-mode .site-footer { display: none; }
 .btn span { transition: transform .2s; }
 .btn:hover span { transform: translate(2px, -2px); }
 .btn:hover { transform: translateY(-1px); }
-.btn--primary { background: var(--blue); color: #fff; }
-.btn--primary:hover { background: var(--navy); }
+.btn--primary { background: var(--navy); color: #fff; }
+.btn--primary:hover { background: var(--blue); }
 .btn--line { background: transparent; color: var(--navy); border-color: var(--navy); }
 .btn--line:hover { background: var(--navy); color: #fff; }
 .btn--sm { padding: 10px 16px; font-size: .84rem; }
