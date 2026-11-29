@@ -1,6 +1,6 @@
-# Solutec — Soluciones que conectan
+# Solutec — Piezas que encajan
 
-Sitio web corporativo de **Solutec**, con identidad visual Opción 4 (*Hub*) del branding original y portafolio de los sistemas desarrollados.
+Sitio web corporativo de **Solutec**, con identidad visual Opción 3 (*Encaje*) del branding original y portafolio de los sistemas desarrollados.
 
 ## Ver el sitio
 
@@ -20,7 +20,7 @@ Luego entrá a `http://localhost:8080`.
 | `styles.css` | Diseño responsive, paleta y tipografías |
 | `script.js` | Menú móvil, filtros, animaciones y formulario |
 | `data.js` | Proyectos del portafolio (editar aquí) |
-| `assets/logo-hub.svg` | Símbolo Hub recreado en SVG |
+| `assets/logo-encaje.svg` | Símbolo Encaje recreado en SVG |
 | `BRAND.md` | Tokens de marca y decisión de identidad |
 
 ## Cambiar los datos de contacto
@@ -30,5 +30,5 @@ Los datos actuales son **de ejemplo** (`hola@solutec.com.ar`, `+54 11 5555-0142`
 ## Identidad
 
 - Paleta: `#102744` · `#1769AA` · `#F4F7FA` · `#A9B8C8`
-- Tipografías: **Outfit** (títulos) e **Inter** (textos), vía Google Fonts
-- Eslogan: *Soluciones que conectan*
+- Tipografías: **Manrope** (títulos) e **Inter** (textos), vía Google Fonts
+- Eslogan: *Piezas que encajan*

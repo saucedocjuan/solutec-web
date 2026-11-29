@@ -4,13 +4,13 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#102744">
-  <meta name="description" content="Solutec — Soluciones que conectan. Desarrollo de software a medida, sistemas de gestión y presencia digital para empresas.">
-  <title>Solutec — Soluciones que conectan</title>
+  <meta name="description" content="Solutec — Piezas que encajan. Desarrollo de software a medida, sistemas de gestión y presencia digital para empresas.">
+  <title>Solutec — Piezas que encajan</title>
 
-  <link rel="icon" type="image/svg+xml" href="assets/logo-hub.svg">
+  <link rel="icon" type="image/svg+xml" href="assets/logo-encaje.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -20,8 +20,8 @@
   <header class="site-header" id="siteHeader">
     <div class="container header-inner">
       <a class="brand" href="#inicio" aria-label="Solutec — inicio">
-        <img class="brand__mark" src="assets/logo-hub.svg" alt="">
-        <span class="brand__name">Solutec<span class="brand__dot">.</span></span>
+        <img class="brand__mark" src="assets/logo-encaje.svg" alt="">
+        <span class="brand__name">SOLUTEC<span class="brand__dot">.</span></span>
       </a>
 
       <nav class="nav" id="mainNav" aria-label="Navegación principal">
@@ -46,9 +46,9 @@
       <div class="hero__grid" aria-hidden="true"></div>
       <div class="container hero__inner">
         <div class="hero__copy" data-reveal>
-          <span class="eyebrow"><span class="eyebrow__dot"></span> Soluciones que conectan</span>
+          <span class="eyebrow"><span class="eyebrow__dot"></span> Piezas que encajan</span>
           <h1 class="hero__title">La tecnología<br>que tu negocio<br><em>necesita.</em></h1>
-          <p class="hero__lead">Diseñamos y desarrollamos sistemas que ordenan tus procesos, conectan tus equipos y hacen crecer tu operación. Simple, a medida y hecho para durar.</p>
+          <p class="hero__lead">Diseñamos y desarrollamos sistemas que ordenan tus procesos, encajan con tu equipo y hacen crecer tu operación. Simple, a medida y hecho para durar.</p>
           <div class="hero__actions">
             <a class="btn btn--primary" href="#proyectos">Ver proyectos <span aria-hidden="true">↗</span></a>
             <a class="btn btn--ghost" href="#contacto">Empezar un proyecto</a>
@@ -60,44 +60,39 @@
         </div>
 
         <div class="hero__visual" data-reveal data-reveal-delay="1" aria-hidden="true">
-          <div class="hub">
-            <svg class="hub__svg" viewBox="0 0 520 520" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <g class="hub__rings">
-                <circle cx="260" cy="260" r="228" stroke="#A9B8C8" stroke-opacity=".35"/>
-                <circle cx="260" cy="260" r="160" stroke="#A9B8C8" stroke-opacity=".5"/>
-                <path d="M260 32v456M32 260h456" stroke="#A9B8C8" stroke-opacity=".18"/>
+          <div class="encaje">
+            <svg class="encaje__svg" viewBox="0 0 520 520" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <mask id="heroEncaje">
+                  <rect x="86" y="86" width="300" height="300" rx="48" fill="#ffffff"/>
+                  <circle cx="362" cy="362" r="112" fill="#000000"/>
+                </mask>
+              </defs>
+              <g class="encaje__grid" stroke="#A9B8C8" stroke-opacity=".16">
+                <path d="M46 46h428M46 260h428M46 474h428"/>
+                <path d="M46 46v428M260 46v428M474 46v428"/>
               </g>
-              <g class="hub__lines" stroke="#1769AA" stroke-opacity=".55" stroke-width="1.6">
-                <line x1="260" y1="260" x2="260" y2="100"/>
-                <line x1="260" y1="260" x2="388" y2="186"/>
-                <line x1="260" y1="260" x2="388" y2="334"/>
-                <line x1="260" y1="260" x2="260" y2="420"/>
-                <line x1="260" y1="260" x2="132" y2="334"/>
-                <line x1="260" y1="260" x2="132" y2="186"/>
-              </g>
-              <g class="hub__spokes" fill="#F4F7FA" stroke="#102744" stroke-width="3">
-                <circle cx="260" cy="100" r="11"/>
-                <circle cx="388" cy="186" r="11"/>
-                <circle cx="388" cy="334" r="11"/>
-                <circle cx="260" cy="420" r="11"/>
-                <circle cx="132" cy="334" r="11"/>
-                <circle cx="132" cy="186" r="11"/>
-              </g>
-              <g class="hub__pulse"><circle cx="260" cy="260" r="56" fill="#1769AA" fill-opacity=".14"/></g>
-              <circle class="hub__core" cx="260" cy="260" r="38" fill="#1769AA"/>
-              <circle cx="260" cy="260" r="13" fill="#F4F7FA"/>
+              <rect class="encaje__square" x="86" y="86" width="300" height="300" rx="48"
+                    fill="#102744" mask="url(#heroEncaje)"/>
+              <rect x="86" y="86" width="300" height="300" rx="48" fill="none"
+                    stroke="#1769AA" stroke-opacity=".55" stroke-width="3" mask="url(#heroEncaje)"/>
+              <circle class="encaje__circle" cx="362" cy="362" r="112" fill="#1769AA"
+                      stroke="#F4F7FA" stroke-width="5"/>
+              <circle cx="362" cy="362" r="40" fill="#F4F7FA" fill-opacity=".16"/>
+              <rect x="150" y="150" width="118" height="118" rx="22" fill="none"
+                    stroke="#F4F7FA" stroke-opacity=".18" stroke-width="2"/>
             </svg>
 
-            <div class="hub-card hub-card--top">
-              <span class="hub-card__icon">↗</span>
+            <div class="encaje-card encaje-card--top">
+              <span class="encaje-card__icon">↗</span>
               <div><strong>Procesos optimizados</strong><small>Tiempo ahorrado: 38%</small></div>
             </div>
-            <div class="hub-card hub-card--right">
-              <span class="hub-card__icon">◈</span>
-              <div><strong>Todo conectado</strong><small>6 módulos activos</small></div>
+            <div class="encaje-card encaje-card--right">
+              <span class="encaje-card__icon">◈</span>
+              <div><strong>Piezas alineadas</strong><small>6 módulos activos</small></div>
             </div>
-            <div class="hub-card hub-card--bottom">
-              <span class="hub-card__icon">✓</span>
+            <div class="encaje-card encaje-card--bottom">
+              <span class="encaje-card__icon">✓</span>
               <div><strong>Datos en vivo</strong><small>Actualizado ahora</small></div>
             </div>
           </div>
@@ -119,7 +114,7 @@
       <div class="container">
         <div class="section-head" data-reveal>
           <span class="eyebrow">Qué hacemos</span>
-          <h2 class="section-title">Soluciones pensadas<br>para <em>conectar</em> tu operación</h2>
+          <h2 class="section-title">Soluciones pensadas<br>para <em>encajar</em> en tu operación</h2>
           <p class="section-lead">Cada empresa es distinta. Por eso construimos herramientas que se adaptan a tu forma de trabajar, no al revés.</p>
         </div>
 
@@ -160,7 +155,7 @@
             </div>
             <span class="solution-card__num">04</span>
             <h3>Integraciones</h3>
-            <p>Conectamos tus sistemas existentes para que los datos fluyan sin copiar ni pegar.</p>
+            <p>Ajustamos tus sistemas existentes para que los datos fluyan sin copiar ni pegar.</p>
             <ul><li>APIs y webhooks</li><li>Migración de datos</li><li>Automatizaciones</li></ul>
           </article>
         </div>
@@ -227,7 +222,7 @@
       <div class="container nosotros">
         <div class="nosotros__copy" data-reveal>
           <span class="eyebrow eyebrow--light">Nosotros</span>
-          <h2 class="section-title section-title--light">Conectamos personas,<br>procesos e <em>ideas.</em></h2>
+          <h2 class="section-title section-title--light">Diseñamos para que<br>todo <em>encaje.</em></h2>
           <p class="section-lead section-lead--light">Somos un equipo de desarrollo enfocado en construir herramientas que la gente quiera usar. Creemos en la simplicidad, en el código bien hecho y en las relaciones a largo plazo.</p>
           <div class="values">
             <div class="value"><span>01</span><div><strong>Cercanía</strong><p>Hablamos tu idioma, sin tecnicismos innecesarios.</p></div></div>
@@ -242,8 +237,8 @@
             <footer><strong>María González</strong><span>Gerente de Operaciones · Cliente demo</span></footer>
           </blockquote>
           <div class="aside-card">
-            <img src="assets/logo-hub.svg" alt="">
-            <div><strong>Soluciones que conectan</strong><span>Nuestra promesa, en cada proyecto.</span></div>
+            <img src="assets/logo-encaje.svg" alt="">
+            <div><strong>Piezas que encajan</strong><span>Nuestra promesa, en cada proyecto.</span></div>
           </div>
         </div>
       </div>
@@ -254,7 +249,7 @@
       <div class="container contact__inner">
         <div class="contact__copy" data-reveal>
           <span class="eyebrow">Contacto</span>
-          <h2 class="section-title">¿Hacemos que<br><em>conecte?</em></h2>
+          <h2 class="section-title">¿Hacemos que<br><em>encaje?</em></h2>
           <p class="section-lead">Contanos qué necesitás y te respondemos con una propuesta concreta. Sin compromiso.</p>
 
           <div class="contact-list">
@@ -300,10 +295,10 @@
     <div class="container footer-inner">
       <div class="footer-brand">
         <a class="brand" href="#inicio">
-          <img class="brand__mark" src="assets/logo-hub.svg" alt="">
-          <span class="brand__name">Solutec<span class="brand__dot">.</span></span>
+          <img class="brand__mark" src="assets/logo-encaje.svg" alt="">
+          <span class="brand__name">SOLUTEC<span class="brand__dot">.</span></span>
         </a>
-        <p>Soluciones que conectan.<br>Tecnología hecha a tu medida.</p>
+        <p>Piezas que encajan.<br>Tecnología hecha a tu medida.</p>
       </div>
       <nav class="footer-nav" aria-label="Enlaces del pie">
         <div><strong>Navegación</strong><a href="#soluciones">Soluciones</a><a href="#proyectos">Proyectos</a><a href="#proceso">Proceso</a></div>

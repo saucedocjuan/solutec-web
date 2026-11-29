@@ -1,22 +1,22 @@
-# Solutec — Identidad visual (Opción 4: Hub)
+# Solutec — Identidad visual (Opción 3: Encaje)
 
-Fuente: `E:\Escritorio\Logo Solutec (1).pdf`, página 5.
+Fuente: `E:\Escritorio\Logo Solutec (1).pdf`, página 4.
 
 ## Concepto
-> Un hexágono con un nodo central: la tecnología como centro que reúne las soluciones. Vertical y sólida.
+> Cuadrado y círculo que se superponen: la solución encaja con la tecnología. Sobria y corporativa.
 
-- **Eslogan:** Soluciones que conectan
-- **Tipografía de títulos:** Outfit
+- **Eslogan:** Piezas que encajan
+- **Tipografía de títulos:** Manrope
 - **Tipografía de textos:** Inter
 
 ## Paleta
 
 | Rol | Color | Uso |
 |---|---|---|
-| Principal — confianza | `#102744` | Azul marino. Fondos oscuros, titulares, logo |
-| Secundario — innovación | `#1769AA` | Azul tecnológico. Acentos, CTA, nodos |
-| Fondos — claridad | `#F4F7FA` | Blanco frío. Secciones claras |
-| Detalles — equilibrio | `#A9B8C8` | Gris azulado. Bordes, textos secundarios |
+| Principal — confianza | `#102744` | Azul marino. Fondos oscuros, titulares, cuadrado del símbolo |
+| Secundario — innovación | `#1769AA` | Azul tecnológico. Acentos, CTA, círculo del símbolo |
+| Fondos — claridad | `#F4F7FA` | Blanco frío. Secciones claras y detalle del símbolo |
+| Detalles — equilibrio | `#A9B8C8` | Gris azulado. Bordes, rejilla, textos secundarios |
 
 ## Contacto (placeholders a completar)
 - Nombre: `[Nombre Apellido]` · Cargo: `[Cargo]`
@@ -25,6 +25,7 @@ Fuente: `E:\Escritorio\Logo Solutec (1).pdf`, página 5.
 - Ubicación: `[ciudad, país]`
 
 ## Notas de implementación
-- El wordmark se renderiza con HTML + Google Fonts (Outfit) para que sea nítido y adaptable.
-- El símbolo se recrea en `assets/logo-hub.svg` con la paleta oficial.
-- El PDF original incluye las 4 opciones; se eligió la 4 por pedido del cliente.
+- El wordmark se renderiza en mayúsculas con HTML + Google Fonts (Manrope) para que sea nítido y adaptable.
+- El símbolo se recrea en `assets/logo-encaje.svg`: un cuadrado redondeado con un recorte circular donde encaja un círculo azul.
+- El hero reutiliza el mismo concepto a gran escala (cuadrado + círculo + rejilla técnica).
+- El PDF original incluye las 4 opciones; se eligió la 3 por pedido del cliente.
