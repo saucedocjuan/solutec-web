@@ -1,12 +1,12 @@
 /* ================================================================
    Solutec — interacciones de la web
+   Navegación por secciones (una a la vez, sin scroll general)
    ================================================================ */
 (function () {
   'use strict';
 
-  /* ---------- Arrancar siempre arriba ---------- */
   if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
-  if (!window.location.hash) window.scrollTo(0, 0);
+  const enterApp = () => document.body.classList.add('app-mode');
 
   /* ---------- Intro (se reproduce en cada carga) ---------- */
   const intro = document.getElementById('intro');
@@ -16,6 +16,7 @@
 
     if (skip || reduce) {
       intro.remove();
+      enterApp();
     } else {
       document.body.classList.add('intro-active');
       window.requestAnimationFrame(() => intro.classList.add('is-playing'));
@@ -23,33 +24,16 @@
       window.setTimeout(() => {
         intro.classList.add('is-done');
         document.body.classList.remove('intro-active');
+        enterApp();
         window.setTimeout(() => intro.remove(), 900);
       }, 2350);
     }
+  } else {
+    enterApp();
   }
-
-  /* ---------- Header / presentación ---------- */
-  const header = document.getElementById('siteHeader');
-  let presentation = true;
-  document.body.classList.add('is-presentation');
-
-  const onScroll = () => {
-    if (presentation && window.scrollY > 60) {
-      presentation = false;
-      document.body.classList.remove('is-presentation');
-    }
-    header?.classList.toggle('is-scrolled', window.scrollY > 20);
-  };
-
-  if (window.location.hash && window.location.hash !== '#inicio') {
-    presentation = false;
-    document.body.classList.remove('is-presentation');
-  }
-
-  onScroll();
-  window.addEventListener('scroll', onScroll, { passive: true });
 
   /* ---------- Menú móvil ---------- */
+  const header = document.getElementById('siteHeader');
   const toggle = document.getElementById('menuToggle');
   const nav = document.getElementById('mainNav');
 
@@ -65,78 +49,61 @@
     toggle.setAttribute('aria-label', open ? 'Cerrar menú' : 'Abrir menú');
   });
 
-  nav?.querySelectorAll('a').forEach(link => link.addEventListener('click', closeMenu));
   document.addEventListener('keydown', e => { if (e.key === 'Escape') closeMenu(); });
   document.addEventListener('click', e => {
     if (nav?.classList.contains('is-open') && !header.contains(e.target)) closeMenu();
   });
 
-  /* ---------- Reveal al hacer scroll ---------- */
-  const revealables = document.querySelectorAll('[data-reveal]');
-  revealables.forEach(el => {
-    const delay = Number(el.dataset.revealDelay || 0);
-    if (delay) el.style.setProperty('--reveal-delay', `${delay * 0.12}s`);
-  });
+  /* ---------- Navegación por secciones ---------- */
+  const sections = Array.from(document.querySelectorAll('main section[id]'));
+  const navLinks = Array.from(nav?.querySelectorAll('a[href^="#"]') || []);
 
-  if ('IntersectionObserver' in window) {
-    const revealObserver = new IntersectionObserver((entries, obs) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('is-visible');
-          obs.unobserve(entry.target);
-        }
-      });
-    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
-    revealables.forEach(el => revealObserver.observe(el));
-  } else {
-    revealables.forEach(el => el.classList.add('is-visible'));
-  }
+  const showSection = (id, updateUrl = true) => {
+    const target = document.getElementById(id);
+    if (!target || !target.matches('main section')) return false;
 
-  /* ---------- Contadores ---------- */
-  const counters = document.querySelectorAll('[data-count]');
-  const animateCounter = el => {
-    const target = Number(el.dataset.count);
-    const suffix = el.dataset.suffix || '';
-    const duration = 1500;
-    const start = performance.now();
+    sections.forEach(section => {
+      const active = section === target;
+      section.hidden = !active;
+      section.classList.toggle('is-active', active);
+      if (active) {
+        section.scrollTop = 0;
+        section.querySelectorAll('[data-reveal]').forEach(el => el.classList.add('is-visible'));
+      }
+    });
 
-    const tick = now => {
-      const progress = Math.min((now - start) / duration, 1);
-      const eased = 1 - Math.pow(1 - progress, 3);
-      const value = target * eased;
-      el.textContent = (target < 10 ? value.toFixed(0) : Math.round(value)) + suffix;
-      if (progress < 1) requestAnimationFrame(tick);
-    };
-    requestAnimationFrame(tick);
+    navLinks.forEach(link => {
+      link.classList.toggle('is-active', link.getAttribute('href') === `#${id}`);
+    });
+
+    closeMenu();
+    if (updateUrl && window.location.hash !== `#${id}`) {
+      history.pushState(null, '', `#${id}`);
+    }
+    return true;
   };
 
-  if ('IntersectionObserver' in window) {
-    const counterObserver = new IntersectionObserver((entries, obs) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          animateCounter(entry.target);
-          obs.unobserve(entry.target);
-        }
-      });
-    }, { threshold: 0.6 });
-    counters.forEach(el => counterObserver.observe(el));
-  } else {
-    counters.forEach(animateCounter);
+  const sectionFromHash = () => {
+    const id = window.location.hash.replace('#', '');
+    return id && document.getElementById(id)?.matches('main section') ? id : 'inicio';
+  };
+
+  const initialSection = sectionFromHash();
+  showSection(initialSection, false);
+  if (window.location.hash !== `#${initialSection}`) {
+    history.replaceState(null, '', `#${initialSection}`);
   }
 
-  /* ---------- Nav activa ---------- */
-  const sections = document.querySelectorAll('main section[id]');
-  const navLinks = Array.from(nav?.querySelectorAll('a') || []);
-  if ('IntersectionObserver' in window && sections.length) {
-    const sectionObserver = new IntersectionObserver(entries => {
-      entries.forEach(entry => {
-        if (!entry.isIntersecting) return;
-        const id = entry.target.id;
-        navLinks.forEach(link => link.classList.toggle('is-active', link.getAttribute('href') === `#${id}`));
-      });
-    }, { rootMargin: '-35% 0px -60% 0px' });
-    sections.forEach(section => sectionObserver.observe(section));
-  }
+  document.querySelectorAll('a[href^="#"]').forEach(link => {
+    link.addEventListener('click', e => {
+      const id = (link.getAttribute('href') || '').slice(1);
+      if (!id || !document.getElementById(id)?.matches('main section')) return;
+      e.preventDefault();
+      showSection(id, true);
+    });
+  });
+
+  window.addEventListener('popstate', () => showSection(sectionFromHash(), false));
 
   /* ---------- Proyectos ---------- */
   const grid = document.getElementById('projectsGrid');
@@ -196,8 +163,8 @@
     if (!toast) return;
     toast.textContent = message;
     toast.classList.add('is-visible');
-    clearTimeout(toastTimer);
-    toastTimer = setTimeout(() => toast.classList.remove('is-visible'), 4000);
+    window.clearTimeout(toastTimer);
+    toastTimer = window.setTimeout(() => toast.classList.remove('is-visible'), 4000);
   };
 
   form?.addEventListener('submit', e => {

@@ -31,9 +31,9 @@ Los datos actuales son **de ejemplo** (`hola@solutec.com.ar`, `+54 11 5555-0142`
 
 En **cada carga** se muestra la animación del símbolo Encaje: las piezas giran y encajan con una onda de choque, aparece el wordmark letra por letra y el overlay se cierra como un iris. Para saltarla: `?nointro=1` al final de la URL (también se omite si el sistema tiene activado “reducir movimiento”).
 
-## Entrada
+## Navegación
 
-Después de la intro, la primera pantalla muestra únicamente **Soluciones** con una línea de presentación y el botón *Ver soluciones*. El header y el resto de las secciones aparecen al scrollear.
+Después de la intro queda visible una sola sección: **Soluciones**. No hay scroll general: para pasar a Proyectos, Cómo trabajamos, Nosotros o Contacto se usa el menú (o el botón *Ver soluciones*). Cada sección ocupa el viewport y tiene scroll interno si el contenido es largo. La URL refleja la sección activa con `#proyectos`, `#contacto`, etc.
 
 ## Identidad
 
