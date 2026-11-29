@@ -19,7 +19,7 @@ Fuente: `E:\Escritorio\Logo Solutec (1).pdf`, página 4.
 | Detalles — equilibrio | `#A9B8C8` | Gris azulado. Bordes, rejilla, textos secundarios |
 
 ## Contacto (placeholders a completar)
-- Nombre: `[Nombre Apellido]` · Cargo: `[Cargo]`
+- Nombre: Juan Saucedo · Cargo: Contacto
 - Email: `solutec.consultas@gmail.com`
 - WhatsApp: `+54 9 341 336-1923` · `https://wa.me/5493413361923`
 - Ubicación: `[ciudad, país]`

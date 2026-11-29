@@ -25,7 +25,7 @@ Luego entrá a `http://localhost:8080`.
 
 ## Cambiar los datos de contacto
 
-El email (`solutec.consultas@gmail.com`) y el WhatsApp (`+54 9 341 336-1923`, `https://wa.me/5493413361923`) ya son reales. La ubicación y el nombre de contacto siguen siendo **de ejemplo**; reemplazarlos en `index.html` dentro de `#contacto` y el footer.
+El email (`solutec.consultas@gmail.com`), el WhatsApp (`+54 9 341 336-1923`, `https://wa.me/5493413361923`) y el nombre de contacto (**Juan Saucedo**) ya son reales. La ubicación sigue siendo **de ejemplo**; reemplazarla en `index.html` dentro de `#contacto` y el footer.
 
 ## Intro de entrada
 
