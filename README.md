@@ -56,4 +56,4 @@ Después de la intro queda visible una sola sección: **Soluciones**. No hay scr
 - Paleta: `#14243A` (azul institucional) · `#315B82` (azul secundario) · `#F5F6F8` (gris institucional) · `#FFFFFF` (blanco)
 - Tipografías: **Manrope** (títulos y encabezados) e **Inter** (textos, descripciones y navegación), vía Google Fonts
 - Estilo: limpio pero no vacío, composiciones editoriales, tipografía protagonista, reglas finas, espacios amplios, animaciones discretas y transiciones suaves
-- Fotografía: pendiente de seleccionar un set acorde con esta línea
+- Material visual: solo capturas reales de desarrollos propios, sin fotos de stock ni imágenes inventadas

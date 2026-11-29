@@ -57,7 +57,7 @@ Símbolo: **Opción 3 — Encaje**. Lema: **Piezas que encajan**.
 - **Tipografía:** Manrope para títulos y encabezados; Inter para textos, descripciones y navegación.
 - **Estilo:** limpio pero no vacío. Composiciones editoriales, tipografía protagonista y elegante, reglas finas, espacios amplios, sin gradientes ni sombras pesadas.
 - **Movimiento:** animaciones discretas y transiciones suaves. La intro se reproduce en cada carga y se puede omitir con `?nointro=1`.
-- **Fotografía:** las imágenes deben estar cuidadosamente seleccionadas y coherentes con esta línea; queda pendiente incorporar el set definitivo.
+- **Material visual:** se usan únicamente capturas reales de desarrollos propios, tratadas con encuadre editorial. No se incorporan fotografías de stock ni imágenes inventadas.
 
 ## Contacto
 

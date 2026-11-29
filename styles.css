@@ -253,12 +253,9 @@ body.app-mode .site-footer { display: none; }
 .value strong { display: block; font-family: 'Manrope', sans-serif; font-size: 1.05rem; font-weight: 700; }
 .value p { margin-top: 3px; font-size: .85rem; color: rgba(255, 255, 255, .58); }
 .nosotros__aside { display: grid; gap: 18px; padding-top: 42px; }
-.quote { margin: 0; padding: 0 0 0 26px; border-left: 3px solid var(--blue-light); }
-.quote__mark { display: block; font-family: 'Manrope', sans-serif; font-size: 4rem; line-height: .8; color: var(--blue-light); }
-.quote p { font-family: 'Manrope', sans-serif; font-size: 1.35rem; line-height: 1.45; }
-.quote footer { margin-top: 22px; display: grid; gap: 3px; }
-.quote footer strong { font-size: .9rem; }
-.quote footer span { font-size: .76rem; color: rgba(255, 255, 255, .55); }
+.aside-shot { margin: 0; border: 1px solid rgba(255, 255, 255, .16); border-radius: 6px; overflow: hidden; background: #fff; }
+.aside-shot img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: top center; }
+.aside-shot figcaption { padding: 12px 16px; font-size: .74rem; color: rgba(255, 255, 255, .58); border-top: 1px solid rgba(255, 255, 255, .12); }
 .aside-card { display: flex; align-items: center; gap: 14px; padding: 18px 20px; background: #fff; border-radius: 6px; }
 .aside-card img { width: 38px; height: 38px; }
 .aside-card strong { display: block; font-family: 'Manrope', sans-serif; font-size: .95rem; font-weight: 700; }
