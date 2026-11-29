@@ -4,6 +4,10 @@
 (function () {
   'use strict';
 
+  /* ---------- Arrancar siempre arriba ---------- */
+  if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+  if (!window.location.hash) window.scrollTo(0, 0);
+
   /* ---------- Intro (se reproduce en cada carga) ---------- */
   const intro = document.getElementById('intro');
   if (intro) {
