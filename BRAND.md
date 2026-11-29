@@ -16,6 +16,7 @@ Símbolo: **Opción 3 — Encaje**. Lema comercial: **Soluciones que conectan**.
 - **Público objetivo:** pequeñas y medianas empresas, comercios y emprendimientos.
 - **Enfoque comercial:** no vendemos programación; entendemos los problemas de cada negocio y ofrecemos soluciones tecnológicas.
 - **Frase de enfoque:** *Conectamos ideas, tecnología y negocios. Desarrollamos soluciones tecnológicas que integran procesos, optimizan recursos y transforman necesidades en oportunidades.*
+- **Propuesta de valor — Quiénes somos:** *Tecnología con propósito. Soluciones que generan valor.* SOLUTEC es una empresa de tecnología especializada en soluciones digitales para pequeñas y medianas empresas; integra conocimiento tecnológico, análisis y desarrollo para crear sistemas de gestión, software a medida y plataformas web.
 
 Ejemplos que guían el mensaje:
 

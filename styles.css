@@ -242,8 +242,9 @@ body.app-mode .site-footer { display: none; }
 
 /* ---------------- Nosotros ---------------- */
 .nosotros { display: grid; grid-template-columns: 1.05fr .95fr; gap: 90px; align-items: start; }
-.nosotros .section-lead { margin-bottom: 40px; }
-.values { display: grid; }
+.nosotros .section-lead { margin-bottom: 0; }
+.nosotros .section-lead + .section-lead { margin-top: 14px; }
+.values { display: grid; margin-top: 40px; }
 .value { display: flex; gap: 20px; padding: 18px 0; border-top: 1px solid rgba(255, 255, 255, .14); }
 .value > span { font-family: 'Manrope', sans-serif; font-size: .78rem; font-weight: 700; color: var(--blue-light); padding-top: 4px; }
 .value strong { display: block; font-family: 'Manrope', sans-serif; font-size: 1.05rem; font-weight: 700; }
