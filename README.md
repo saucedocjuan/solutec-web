@@ -31,6 +31,10 @@ Los datos actuales son **de ejemplo** (`hola@solutec.com.ar`, `+54 11 5555-0142`
 
 En **cada carga** se muestra la animación del símbolo Encaje: las piezas giran y encajan con una onda de choque, aparece el wordmark letra por letra y el overlay se cierra como un iris. Para saltarla: `?nointro=1` al final de la URL (también se omite si el sistema tiene activado “reducir movimiento”).
 
+## Entrada
+
+Después de la intro, la primera pantalla muestra únicamente **Soluciones** con una línea de presentación y el botón *Ver soluciones*. El header y el resto de las secciones aparecen al scrollear.
+
 ## Identidad
 
 - Paleta: `#102744` · `#1769AA` · `#F4F7FA` · `#A9B8C8`

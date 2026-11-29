@@ -24,9 +24,24 @@
     }
   }
 
-  /* ---------- Header ---------- */
+  /* ---------- Header / presentación ---------- */
   const header = document.getElementById('siteHeader');
-  const onScroll = () => header?.classList.toggle('is-scrolled', window.scrollY > 20);
+  let presentation = true;
+  document.body.classList.add('is-presentation');
+
+  const onScroll = () => {
+    if (presentation && window.scrollY > 60) {
+      presentation = false;
+      document.body.classList.remove('is-presentation');
+    }
+    header?.classList.toggle('is-scrolled', window.scrollY > 20);
+  };
+
+  if (window.location.hash && window.location.hash !== '#inicio') {
+    presentation = false;
+    document.body.classList.remove('is-presentation');
+  }
+
   onScroll();
   window.addEventListener('scroll', onScroll, { passive: true });
 

@@ -27,5 +27,5 @@ Fuente: `E:\Escritorio\Logo Solutec (1).pdf`, página 4.
 ## Notas de implementación
 - El wordmark se renderiza en mayúsculas con HTML + Google Fonts (Manrope) para que sea nítido y adaptable.
 - El símbolo se recrea en `assets/logo-encaje.svg`: un cuadrado redondeado con un recorte circular donde encaja un círculo azul.
-- El hero reutiliza el mismo concepto a gran escala (cuadrado + círculo + rejilla técnica).
+- La pantalla de entrada muestra únicamente “Soluciones” con el eslogan; el header y el resto del contenido aparecen al scrollear.
 - El PDF original incluye las 4 opciones; se eligió la 3 por pedido del cliente.
