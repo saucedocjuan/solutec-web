@@ -43,7 +43,7 @@ No hay datos de ejemplo: no hay testimonios ni métricas inventadas. Los proyect
 
 ## Automatización opcional con IA
 
-Hay una automatización separada, sin costo fijo, en [`automation/apps-script/`](automation/apps-script/). Usa **Google Apps Script + Gemini** sobre `solutec.consultas@gmail.com`: cuando llega una consulta con asunto `Consulta Solutec`, clasifica el mensaje, responde al visitante por email y te envía un aviso interno con resumen y un link `wa.me` para derivarla por WhatsApp. Las claves se guardan en propiedades del script, nunca en el sitio.
+Hay una automatización separada, sin costo fijo, en [`automation/apps-script/`](automation/apps-script/). Si es la primera vez, empezá por [`INICIO-RAPIDO.md`](automation/apps-script/INICIO-RAPIDO.md). Usa **Google Apps Script + Gemini** sobre `solutec.consultas@gmail.com`: cuando llega una consulta con asunto `Consulta Solutec`, clasifica el mensaje, responde al visitante por email y te envía un aviso interno con resumen y un link `wa.me` para derivarla por WhatsApp. Las claves se guardan en propiedades del script, nunca en el sitio.
 
 El sitio sigue siendo estático: el formulario abre el correo con la consulta cargada. Esta automatización no se ejecuta desde GitHub Pages.
 
