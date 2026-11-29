@@ -72,5 +72,5 @@ Símbolo: **Opción 3 — Encaje**. Lema: **Piezas que encajan**.
 - El símbolo se recrea en `assets/logo-encaje.svg` con la paleta vigente: cuadrado `#14243A`, círculo `#315B82`, detalles `#F5F6F8` / `#FFFFFF`.
 - La pantalla de entrada muestra el lema y el mensaje principal; el resto de las secciones se eligen desde el menú, sin scroll general.
 - Los servicios son exactamente tres: Sistemas de gestión, Software a medida y Desarrollo web.
-- No hay testimonios, cifras ni contactos inventados. El formulario abre un correo real a `solutec.consultas@gmail.com` con los datos cargados; no simula envíos.
+- No hay testimonios, cifras ni contactos inventados. El formulario arma la consulta con los datos cargados y abre WhatsApp al número real (`https://wa.me/5493413361923?text=...`); el usuario confirma el envío desde la app. El email `solutec.consultas@gmail.com` queda como contacto directo.
 - El PDF original incluye las 4 opciones; se eligió la 3 por pedido del cliente.

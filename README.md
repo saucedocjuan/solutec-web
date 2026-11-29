@@ -39,7 +39,7 @@ Los datos de contacto ya son reales: email `solutec.consultas@gmail.com`, WhatsA
 
 ## Datos y formulario
 
-No hay datos de ejemplo: no hay testimonios ni métricas inventadas. Los proyectos de `data.js` salen de los desarrollos relevados; los textos restantes son copia de marca, no cifras. El formulario no simula envíos: al completarlo se abre `mailto:solutec.consultas@gmail.com` con asunto y cuerpo cargados, y el usuario confirma el envío en su app de correo.
+No hay datos de ejemplo: no hay testimonios ni métricas inventadas. Los proyectos de `data.js` salen de los desarrollos relevados; los textos restantes son copia de marca, no cifras. El formulario no simula envíos: al completarlo arma un mensaje con los datos cargados y abre `https://wa.me/5493413361923?text=...`; el usuario confirma el envío en WhatsApp. El email `solutec.consultas@gmail.com` sigue disponible como contacto directo en la sección y el footer.
 
 ## Intro de entrada
 
