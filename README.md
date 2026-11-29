@@ -41,6 +41,12 @@ Los datos de contacto ya son reales: email `solutec.consultas@gmail.com`, WhatsA
 
 No hay datos de ejemplo: no hay testimonios ni métricas inventadas. Los proyectos de `data.js` salen de los desarrollos relevados; los textos restantes son copia de marca, no cifras. El formulario no simula envíos: al completarlo se abre `mailto:solutec.consultas@gmail.com` con asunto y cuerpo cargados, y el usuario confirma el envío en su app de correo.
 
+## Automatización opcional con IA
+
+Hay una automatización separada, sin costo fijo, en [`automation/apps-script/`](automation/apps-script/). Usa **Google Apps Script + Gemini** sobre `solutec.consultas@gmail.com`: cuando llega una consulta con asunto `Consulta Solutec`, clasifica el mensaje, responde al visitante por email y te envía un aviso interno con resumen y un link `wa.me` para derivarla por WhatsApp. Las claves se guardan en propiedades del script, nunca en el sitio.
+
+El sitio sigue siendo estático: el formulario abre el correo con la consulta cargada. Esta automatización no se ejecuta desde GitHub Pages.
+
 ## Intro de entrada
 
 En **cada carga** se muestra la animación del símbolo Encaje: el cuadrado y el círculo giran y se conectan con una onda de choque, aparece el wordmark letra por letra y el overlay se cierra como un iris. Para saltarla: `?nointro=1` al final de la URL (también se omite si el sistema tiene activado “reducir movimiento”).
