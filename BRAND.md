@@ -21,7 +21,7 @@ Fuente: `E:\Escritorio\Logo Solutec (1).pdf`, página 4.
 ## Contacto (placeholders a completar)
 - Nombre: `[Nombre Apellido]` · Cargo: `[Cargo]`
 - Email: `solutec.consultas@gmail.com`
-- Teléfono: `[teléfono]`
+- WhatsApp: `+54 9 341 336-1923` · `https://wa.me/5493413361923`
 - Ubicación: `[ciudad, país]`
 
 ## Notas de implementación
