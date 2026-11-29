@@ -29,7 +29,7 @@ Los datos actuales son **de ejemplo** (`hola@solutec.com.ar`, `+54 11 5555-0142`
 
 ## Intro de entrada
 
-Al primer ingreso se muestra una animación única del símbolo Encaje (el cuadrado y el círculo se juntan) y luego se revela la página. Se guarda en `localStorage` para no repetirse. Para volver a verla: `?intro=1` al final de la URL.
+En **cada carga** se muestra la animación del símbolo Encaje: las piezas giran y encajan con una onda de choque, aparece el wordmark letra por letra y el overlay se cierra como un iris. Para saltarla: `?nointro=1` al final de la URL (también se omite si el sistema tiene activado “reducir movimiento”).
 
 ## Identidad
 

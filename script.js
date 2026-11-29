@@ -4,27 +4,23 @@
 (function () {
   'use strict';
 
-  /* ---------- Intro (una sola vez) ---------- */
+  /* ---------- Intro (se reproduce en cada carga) ---------- */
   const intro = document.getElementById('intro');
   if (intro) {
-    let seen = false;
-    try { seen = localStorage.getItem('solutec-intro-seen') === '1'; } catch (_) { /* sin storage */ }
-    const force = new URLSearchParams(window.location.search).has('intro');
+    const skip = new URLSearchParams(window.location.search).has('nointro');
     const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-    if ((seen && !force) || reduce) {
+    if (skip || reduce) {
       intro.remove();
     } else {
       document.body.classList.add('intro-active');
       window.requestAnimationFrame(() => intro.classList.add('is-playing'));
 
-      const finish = () => {
+      window.setTimeout(() => {
         intro.classList.add('is-done');
         document.body.classList.remove('intro-active');
-        try { localStorage.setItem('solutec-intro-seen', '1'); } catch (_) { /* sin storage */ }
-        window.setTimeout(() => intro.remove(), 800);
-      };
-      window.setTimeout(finish, 2200);
+        window.setTimeout(() => intro.remove(), 900);
+      }, 2350);
     }
   }
 

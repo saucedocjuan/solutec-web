@@ -18,6 +18,8 @@
 
   <!-- ================= INTRO (una sola vez) ================= -->
   <div class="intro" id="intro" aria-hidden="true">
+    <div class="intro__radar"></div>
+    <div class="intro__ring"></div>
     <div class="intro__inner">
       <svg class="intro__svg" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
         <defs>
@@ -26,14 +28,23 @@
             <circle cx="48" cy="48" r="17" fill="#000000"/>
           </mask>
         </defs>
+        <g class="intro__sparks" fill="#4AA8E8">
+          <circle cx="2" cy="2" r="1.8" style="--dx:46px;--dy:46px"/>
+          <circle cx="62" cy="2" r="1.8" style="--dx:-14px;--dy:46px"/>
+          <circle cx="2" cy="62" r="1.8" style="--dx:46px;--dy:-14px"/>
+          <circle cx="62" cy="62" r="1.8" style="--dx:-14px;--dy:-14px"/>
+        </g>
         <rect class="intro__square" x="6" y="6" width="38" height="38" rx="9" fill="#F4F7FA" mask="url(#introNotch)"/>
+        <circle class="intro__wave" cx="48" cy="48" r="17" stroke="#4AA8E8" stroke-width="2"/>
         <circle class="intro__circle" cx="48" cy="48" r="17" fill="#1769AA" stroke="#F4F7FA" stroke-width="3"/>
         <circle class="intro__core" cx="48" cy="48" r="6" fill="#F4F7FA"/>
       </svg>
-      <span class="intro__name">SOLUTEC<span>.</span></span>
+      <span class="intro__name">
+        <span style="--i:0">S</span><span style="--i:1">O</span><span style="--i:2">L</span><span style="--i:3">U</span><span style="--i:4">T</span><span style="--i:5">E</span><span style="--i:6">C</span><span class="intro__dot" style="--i:7">.</span>
+      </span>
       <span class="intro__tagline">Piezas que encajan</span>
     </div>
-    <span class="intro__progress"></span>
+    <span class="intro__progress"><i></i></span>
   </div>
 
   <!-- ================= HEADER ================= -->
