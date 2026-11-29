@@ -27,6 +27,10 @@ Luego entrá a `http://localhost:8080`.
 
 Los datos de contacto ya son reales: email `solutec.consultas@gmail.com`, WhatsApp `+54 9 341 336-1923` (`https://wa.me/5493413361923`), nombre **Juan Saucedo** y ubicación **Rosario, Santa Fe, Argentina**. Están en `index.html` dentro de `#contacto` y el footer.
 
+## Datos y formulario
+
+No hay datos de ejemplo: no hay testimonios ni métricas inventadas. Los proyectos de `data.js` salen de los desarrollos relevados; los textos restantes son copia de marca, no cifras. El formulario no simula envíos: al completarlo se abre `mailto:solutec.consultas@gmail.com` con asunto y cuerpo cargados, y el usuario confirma el envío en su app de correo.
+
 ## Intro de entrada
 
 En **cada carga** se muestra la animación del símbolo Encaje: el cuadrado y el círculo giran y se conectan con una onda de choque, aparece el wordmark letra por letra y el overlay se cierra como un iris. Para saltarla: `?nointro=1` al final de la URL (también se omite si el sistema tiene activado “reducir movimiento”).

@@ -21,7 +21,7 @@ window.SOLUTEC_PROJECTS = [
     description: "ERP de escritorio con facturación electrónica AFIP (WSFE/CAE/QR), contabilidad, tesorería, stock y multi-sucursal. Incluye backups, reportes y actualizaciones automáticas.",
     tags: ["WinForms", "Facturación", "Multi-sucursal"],
     year: "2024",
-    metric: "42/42 tests · 28 pruebas UI",
+    metric: "Facturación electrónica y multi-sucursal",
     initials: "GP",
     accent: "blue",
     image: "assets/gestionpymes-principal.png"
@@ -32,7 +32,7 @@ window.SOLUTEC_PROJECTS = [
     description: "Landing y plataforma de gimnasio con planes, reserva de clases, registro de socios, pagos simulados y dashboard privado. Diseño oscuro, responsive y orientado a conversión.",
     tags: ["Next.js", "React", "Dashboard"],
     year: "2024",
-    metric: "+300 socios · 60 clases/semana",
+    metric: "Planes, reservas y dashboard privado",
     initials: "FG",
     accent: "sky",
     image: null

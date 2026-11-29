@@ -179,8 +179,19 @@
       showToast('Revisá los campos marcados.');
       return;
     }
-    showToast('¡Listo! Tu consulta fue enviada (demo).');
-    form.reset();
+    const valor = campo => form.elements[campo]?.value.trim() || '';
+    const asunto = `Consulta Solutec — ${valor('nombre')}`;
+    const cuerpo = [
+      `Nombre: ${valor('nombre')}`,
+      `Empresa: ${valor('empresa') || '-'}`,
+      `Email: ${valor('email')}`,
+      `Teléfono: ${valor('telefono') || '-'}`,
+      '',
+      'Consulta:',
+      valor('mensaje')
+    ].join('\n');
+    window.location.href = `mailto:solutec.consultas@gmail.com?subject=${encodeURIComponent(asunto)}&body=${encodeURIComponent(cuerpo)}`;
+    showToast('Se abrió tu correo con la consulta lista. Revisalo y enviá el mail.');
   });
 
   form?.querySelectorAll('input, textarea').forEach(field => {
