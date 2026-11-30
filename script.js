@@ -8,6 +8,33 @@
   if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
   const enterApp = () => document.body.classList.add('app-mode');
 
+  /* ---------- Evitar el "pull to refresh" del navegador en móvil ----------
+     Sólo bloquea el gesto hacia abajo cuando la sección activa ya está arriba.
+     El scroll normal dentro de cada sección sigue funcionando. */
+  (() => {
+    let startY = 0;
+    let startX = 0;
+    const opciones = { passive: false };
+
+    document.addEventListener('touchstart', e => {
+      if (e.touches.length !== 1) return;
+      startY = e.touches[0].clientY;
+      startX = e.touches[0].clientX;
+    }, opciones);
+
+    document.addEventListener('touchmove', e => {
+      if (e.touches.length !== 1) return;
+      if (e.target.closest?.('input, textarea, select, [contenteditable]')) return;
+
+      const dy = e.touches[0].clientY - startY;
+      const dx = e.touches[0].clientX - startX;
+      if (dy <= 0 || Math.abs(dx) > Math.abs(dy)) return;
+
+      const activa = document.querySelector('main section.is-active');
+      if (!activa || activa.scrollTop <= 0) e.preventDefault();
+    }, opciones);
+  })();
+
   /* ---------- Intro (se reproduce en cada carga) ---------- */
   const intro = document.getElementById('intro');
   if (intro) {
