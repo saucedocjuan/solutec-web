@@ -69,6 +69,10 @@
         indicador.classList.remove('is-ready');
         indicador.style.setProperty('--pull', '90px');
         indicador.textContent = 'Actualizando…';
+        const destino = new URL(window.location.href);
+        destino.hash = 'inicio';
+        destino.searchParams.delete('nointro');
+        history.replaceState(null, '', destino.href);
         window.location.reload();
         return;
       }
