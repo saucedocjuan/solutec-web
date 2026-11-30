@@ -353,13 +353,27 @@ body.intro-active .site-footer { opacity: 0; }
 }
 .intro.is-done { clip-path: circle(0% at 50% 50%); pointer-events: none; }
 
+/* Si el JS se detiene, el intro se retira solo y el contenido aparece. */
+.intro.is-playing { animation: introFailsafe 4.5s forwards; }
+body.intro-active main,
+body.intro-active .site-header,
+body.intro-active .site-footer { animation: introContentFailsafe 4.5s forwards; }
+@keyframes introFailsafe {
+  0%, 98% { opacity: 1; visibility: visible; }
+  100% { opacity: 0; visibility: hidden; pointer-events: none; }
+}
+@keyframes introContentFailsafe {
+  0%, 98% { opacity: 0; }
+  100% { opacity: 1; transform: none; }
+}
+
 .intro__radar, .intro__ring {
   position: absolute; width: min(78vmin, 460px); aspect-ratio: 1; border-radius: 50%;
   opacity: 0; transition: opacity .5s ease;
 }
 .intro.is-playing .intro__radar, .intro.is-playing .intro__ring { opacity: 1; }
 .intro__radar {
-  background: conic-gradient(from 0deg, transparent 0 62%, rgba(74, 168, 232, .16) 84%, transparent 100%);
+  background: conic-gradient(from 0deg, transparent 0 62%, rgba(49, 91, 130, .2) 84%, transparent 100%);
   animation: introSpin 3.2s linear infinite;
 }
 .intro__ring { border: 1px dashed rgba(169, 184, 200, .3); animation: introSpin 16s linear infinite reverse; }
