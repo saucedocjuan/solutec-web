@@ -8,6 +8,77 @@
   if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
   const enterApp = () => document.body.classList.add('app-mode');
 
+  /* ---------- Deslizar hacia abajo para recargar ----------
+     El modo app no genera scroll en el documento, así que el refresh nativo
+     no se dispara. Reproducimos el gesto: tirar desde el tope y soltar. */
+  (() => {
+    const indicador = document.createElement('div');
+    indicador.className = 'pull-refresh';
+    indicador.setAttribute('role', 'status');
+    indicador.setAttribute('aria-live', 'polite');
+    indicador.textContent = 'Tirá para actualizar';
+    document.body.appendChild(indicador);
+
+    let startY = 0;
+    let startX = 0;
+    let pull = 0;
+    let pulling = false;
+    const LIMITE = 64;
+
+    const enTope = () => {
+      const activa = document.querySelector('main section.is-active');
+      return !activa || activa.scrollTop <= 0;
+    };
+
+    const ocultar = () => {
+      pull = 0;
+      indicador.classList.remove('is-active', 'is-ready');
+      indicador.style.setProperty('--pull', '0px');
+    };
+
+    document.addEventListener('touchstart', e => {
+      if (e.touches.length !== 1) return;
+      if (e.target.closest?.('input, textarea, select, [contenteditable]')) return;
+      startY = e.touches[0].clientY;
+      startX = e.touches[0].clientX;
+      pulling = false;
+      pull = 0;
+    }, { passive: true });
+
+    document.addEventListener('touchmove', e => {
+      if (e.touches.length !== 1 || !enTope()) return;
+
+      const dy = e.touches[0].clientY - startY;
+      const dx = e.touches[0].clientX - startX;
+      if (dy <= 0 || Math.abs(dx) > Math.abs(dy)) return;
+
+      pulling = true;
+      e.preventDefault();
+      pull = Math.min(Math.round(dy * 0.55), 96);
+      indicador.classList.add('is-active');
+      indicador.classList.toggle('is-ready', pull >= LIMITE);
+      indicador.style.setProperty('--pull', `${pull}px`);
+      indicador.textContent = pull >= LIMITE ? 'Suelta para actualizar' : 'Tirá para actualizar';
+    }, { passive: false });
+
+    const soltar = () => {
+      if (!pulling) return;
+      pulling = false;
+      if (pull >= LIMITE) {
+        indicador.classList.add('is-active');
+        indicador.classList.remove('is-ready');
+        indicador.style.setProperty('--pull', '90px');
+        indicador.textContent = 'Actualizando…';
+        window.location.reload();
+        return;
+      }
+      ocultar();
+    };
+
+    document.addEventListener('touchend', soltar, { passive: true });
+    document.addEventListener('touchcancel', soltar, { passive: true });
+  })();
+
   /* ---------- Intro (se reproduce en cada carga) ---------- */
   const intro = document.getElementById('intro');
   if (intro) {

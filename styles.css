@@ -69,6 +69,22 @@ body.app-mode .presentacion { min-height: 0; height: 100%; overflow: hidden; }
 body.app-mode .presentacion.is-active { display: grid; }
 body.app-mode .site-footer { display: none; }
 
+/* Gesto de actualizar: tira hacia abajo desde el tope y suelta para recargar */
+.pull-refresh {
+  --pull: 0px;
+  position: fixed; top: 0; left: 50%; z-index: 300;
+  min-width: 190px; height: 48px; padding: 0 18px;
+  display: grid; place-items: center;
+  background: var(--navy); color: #fff; border-radius: 0 0 8px 8px;
+  font-size: .8rem; font-weight: 600; letter-spacing: .02em;
+  box-shadow: 0 8px 24px rgba(20, 36, 58, .2);
+  transform: translate(-50%, calc(var(--pull) - 56px));
+  opacity: 0; pointer-events: none;
+  transition: transform .18s ease, opacity .18s ease, background .18s ease;
+}
+.pull-refresh.is-active { opacity: 1; }
+.pull-refresh.is-ready { background: var(--blue); }
+
 [data-reveal] {
   opacity: 0; transform: translateY(18px);
   transition: opacity .65s ease, transform .65s ease;
