@@ -5,13 +5,19 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#14243A">
   <meta name="description" content="Solutec — Piezas que encajan. Tecnología para empresas que buscan avanzar. Sistemas de gestión, software a medida y desarrollo web.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://saucedocjuan.github.io/solutec-web/">
+  <meta property="og:title" content="Solutec — Piezas que encajan">
+  <meta property="og:description" content="Tecnología para empresas que buscan avanzar. Sistemas de gestión, software a medida y desarrollo web.">
+  <meta property="og:image" content="https://saucedocjuan.github.io/solutec-web/assets/dashboard-bi.png">
+  <meta name="twitter:card" content="summary_large_image">
   <title>Solutec — Piezas que encajan</title>
 
   <link rel="icon" type="image/svg+xml" href="assets/logo-encaje.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=10">
+  <link rel="stylesheet" href="styles.css?v=13">
 </head>
 <body>
   <a class="skip-link" href="#main">Saltar al contenido</a>
@@ -120,12 +126,49 @@
       <div class="container">
         <div class="section-head section-head--split" data-reveal>
           <div>
-            <span class="eyebrow">Portafolio</span>
-            <h2 class="section-title">Proyectos que<br><em>resuelven</em></h2>
+            <span class="eyebrow">Desarrollos propios</span>
+            <h2 class="section-title">Sistemas hechos para<br><em>necesidades reales</em></h2>
           </div>
-          <p class="section-lead">Una selección de sistemas y plataformas desarrollados por SOLUTEC.</p>
+          <p class="section-lead">No mostramos clientes ni cifras que no podamos verificar. Mostramos software que construimos y los problemas concretos que resuelve.</p>
         </div>
 
+        <div class="casos" data-reveal>
+          <article class="caso">
+            <h3>Gestión PYME</h3>
+            <dl>
+              <dt>Problema</dt>
+              <dd>Ventas, stock y facturación dispersos en planillas distintas.</dd>
+              <dt>Solución</dt>
+              <dd>ERP de escritorio con facturación electrónica AFIP, contabilidad, tesorería, stock y multi-sucursal.</dd>
+              <dt>Resultado</dt>
+              <dd>Un sistema único, con backups, reportes y actualizaciones automáticas.</dd>
+            </dl>
+          </article>
+          <article class="caso" data-reveal-delay="1">
+            <h3>Gestión Logística</h3>
+            <dl>
+              <dt>Problema</dt>
+              <dd>Una operación de transporte chico sin seguimiento centralizado de viajes ni gastos.</dd>
+              <dt>Solución</dt>
+              <dd>Sistema multiempresa con clientes, flota, viajes, facturación y seguimiento GPS, con roles y auditoría.</dd>
+              <dt>Resultado</dt>
+              <dd>Una app móvil y una versión de escritorio trabajando sobre la misma información.</dd>
+            </dl>
+          </article>
+          <article class="caso" data-reveal-delay="2">
+            <h3>MerchaCore</h3>
+            <dl>
+              <dt>Problema</dt>
+              <dd>Repositores sin conectividad en el punto de venta.</dd>
+              <dt>Solución</dt>
+              <dd>PWA instalable y offline-first para pedidos, control de góndolas y asignación de tareas.</dd>
+              <dt>Resultado</dt>
+              <dd>La operación sigue funcionando aunque no haya red.</dd>
+            </dl>
+          </article>
+        </div>
+
+        <h3 class="projects-subtitle" data-reveal>Ver todos los desarrollos</h3>
         <div class="filters" id="projectFilters" role="group" aria-label="Filtrar proyectos" data-reveal></div>
         <div class="projects-grid" id="projectsGrid" data-reveal></div>
 
@@ -243,7 +286,7 @@
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-  <script src="data.js?v=10"></script>
-  <script src="script.js?v=10"></script>
+  <script src="data.js?v=13"></script>
+  <script src="script.js?v=13"></script>
 </body>
 </html>

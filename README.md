@@ -30,7 +30,7 @@ Público: `https://saucedocjuan.github.io/solutec-web/`
 - **Portada:** Piezas que encajan · Tecnología para empresas que buscan avanzar.
 - **Especialización:** Sistemas de gestión · Software a medida · Desarrollo web.
 - **Quiénes somos:** presentación institucional, sin afirmaciones de estructura de equipo que no existe.
-- **Portafolio:** desarrollos reales relevados en `data.js`; no se afirma que estén en operación.
+- **Portafolio:** se muestran tres desarrollos propios con problema → solución → resultado verificable del software, en HTML estático. No hay clientes, testimonios ni cifras inventadas; el listado completo filtrable sale de `data.js`.
 - **Metodología:** cuatro etapas concretas, sin promesas de acompañamiento continuo ni resultados desde la primera entrega.
 
 ## Cambiar los datos de contacto

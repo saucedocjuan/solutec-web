@@ -198,6 +198,18 @@ body.app-mode .site-footer { display: none; }
 .solution-card li { position: relative; padding-left: 15px; font-size: .82rem; }
 .solution-card li::before { content: ''; position: absolute; left: 0; top: .62em; width: 5px; height: 5px; background: var(--blue); }
 
+/* ---------------- Desarrollos propios ---------------- */
+.casos { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; margin-top: 40px; }
+.caso { border-top: 2px solid var(--navy); padding-top: 22px; }
+.caso h3 { font-size: 1.2rem; font-weight: 700; }
+.caso dl { margin: 16px 0 0; display: grid; gap: 12px; }
+.caso dt {
+  font-family: 'Manrope', sans-serif; font-size: .7rem; font-weight: 700;
+  letter-spacing: .08em; text-transform: uppercase; color: var(--blue);
+}
+.caso dd { margin: 0; font-size: .88rem; color: var(--muted); }
+.projects-subtitle { margin-top: 48px; font-size: 1.1rem; font-weight: 700; }
+
 /* ---------------- Projects ---------------- */
 .filters { display: flex; flex-wrap: wrap; gap: 22px; margin-bottom: 28px; }
 .filter-btn {
@@ -423,6 +435,7 @@ body.intro-active .site-footer { opacity: 0; }
   .header-actions { margin-left: auto; }
   .section-head--split { flex-direction: column; align-items: flex-start; gap: 18px; }
   .solutions-grid { grid-template-columns: 1fr; }
+  .casos { grid-template-columns: 1fr; gap: 26px; }
   .process { grid-template-columns: repeat(2, 1fr); row-gap: 30px; }
   .nosotros, .contact__inner { grid-template-columns: 1fr; }
   .nosotros__aside { padding-top: 0; }
